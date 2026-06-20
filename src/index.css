@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 20% 98%;
+    --foreground: 213 32% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 213 32% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 213 32% 12%;
+
+    --primary: 210 72% 24%;
+    --primary-foreground: 210 20% 98%;
+
+    --secondary: 210 30% 94%;
+    --secondary-foreground: 210 72% 24%;
+
+    --muted: 210 20% 96%;
+    --muted-foreground: 213 12% 48%;
+
+    --accent: 38 80% 52%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 24% 90%;
+    --input: 214 24% 90%;
+    --ring: 210 72% 24%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 210 72% 18%;
+    --sidebar-foreground: 210 20% 92%;
+    --sidebar-primary: 38 80% 52%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 210 60% 26%;
+    --sidebar-accent-foreground: 210 20% 96%;
+    --sidebar-border: 210 50% 28%;
+    --sidebar-ring: 38 80% 52%;
+
+    /* Custom tokens */
+    --success: 152 60% 40%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    --info: 210 72% 50%;
+    --info-foreground: 0 0% 100%;
+
+    --header-height: 3.5rem;
+  }
+
+  .dark {
+    --background: 213 32% 8%;
+    --foreground: 210 20% 92%;
+    --card: 213 28% 12%;
+    --card-foreground: 210 20% 92%;
+    --popover: 213 28% 12%;
+    --popover-foreground: 210 20% 92%;
+    --primary: 210 60% 50%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 213 24% 18%;
+    --secondary-foreground: 210 20% 92%;
+    --muted: 213 24% 16%;
+    --muted-foreground: 213 12% 60%;
+    --accent: 38 80% 52%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 213 24% 20%;
+    --input: 213 24% 20%;
+    --ring: 210 60% 50%;
+    --sidebar-background: 213 32% 6%;
+    --sidebar-foreground: 210 20% 85%;
+    --sidebar-primary: 38 80% 52%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 213 28% 14%;
+    --sidebar-accent-foreground: 210 20% 92%;
+    --sidebar-border: 213 24% 16%;
+    --sidebar-ring: 38 80% 52%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", sans-serif;
+  }
+}
+
+@layer utilities {
+  .text-gradient-primary {
+    background: linear-gradient(135deg, hsl(210 72% 24%), hsl(210 60% 40%));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+}
